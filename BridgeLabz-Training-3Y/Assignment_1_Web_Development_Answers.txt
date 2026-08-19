@@ -1,0 +1,172 @@
+ASSIGNMENT 1 Web Development Fundamentals
+
+1.  Difference Between Frontend, Backend, and Full-Stack Development
+
+Frontend Development: Frontend is the part of a website that users can
+see and interact with. It includes the design, layout, buttons, forms,
+menus, and animations. Common technologies: HTML, CSS, JavaScript,
+React, Angular. Example: The Instagram login page, including its
+buttons, input fields, and visual design, is frontend.
+
+Backend Development: Backend is the server-side part of a website. It
+handles business logic, user authentication, data processing, APIs, and
+communication with databases. Common technologies: Java, Python,
+Node.js, PHP, and .NET. Example: When a user logs into Instagram, the
+backend verifies the username and password.
+
+Full-Stack Development: Full-stack development involves working on both
+frontend and backend, and often includes database and API development.
+Example: A full-stack developer can create an online shopping website’s
+product page (frontend), order processing system (backend), and database
+connection.
+
+2.  Client-Server Model in Web Architecture
+
+Basic flow:
+
+[Client / Web Browser] | | HTTP/HTTPS Request v [Web Server /
+Application Server] | | Response v [Client / Web Browser]
+
+Explanation: The client is usually a web browser such as Chrome or
+Firefox. It sends a request to the server. The server processes the
+request and sends a response, such as an HTML page, CSS, JavaScript, or
+JSON data, back to the client.
+
+3.  How a Browser Requests and Displays a Web Page
+
+4.  The user enters a website URL in the browser.
+
+5.  The browser finds the server’s IP address using DNS.
+
+6.  The browser establishes a connection with the web server, usually
+    using HTTPS.
+
+7.  The browser sends an HTTP/HTTPS request to the server.
+
+8.  The server processes the request and returns resources such as HTML,
+    CSS, JavaScript, and images.
+
+9.  The browser downloads these resources.
+
+10. The browser creates the DOM from HTML and applies CSS styles.
+
+11. JavaScript is executed when required.
+
+12. The browser renders the final web page on the screen.
+
+13. Tools Required for a Web Development Environment
+
+14. Code Editor/IDE - Used to write and edit source code. Example:
+    Visual Studio Code.
+
+15. Web Browser - Used to test and debug websites. Examples: Chrome,
+    Firefox, Edge.
+
+16. HTML - Used to create the structure of web pages.
+
+17. CSS - Used to design and style web pages.
+
+18. JavaScript - Used to add interactivity and dynamic behavior.
+
+19. Git - Used for version control and tracking code changes.
+
+20. Node.js and npm - Used to run JavaScript tools and manage packages
+    for many modern web projects.
+
+21. Web Server - Used to serve web applications and handle client
+    requests. Examples: Apache and Nginx.
+
+22. What is a Web Server? Give Examples
+
+A web server is software or a computer system that receives requests
+from web clients and sends web resources or application responses back
+to them. It commonly uses HTTP or HTTPS for communication.
+
+Examples of commonly used web servers: - Apache HTTP Server - Nginx -
+Microsoft IIS - LiteSpeed - Caddy
+
+For example, when a browser requests a web page, a web server can
+receive the request and return the required HTML, CSS, JavaScript, or
+other resources.
+
+6.  Roles of Frontend Developer, Backend Developer, and Database
+    Administrator
+
+Frontend Developer: - Creates the user interface of a website. - Uses
+HTML, CSS, and JavaScript. - Makes websites responsive and
+interactive. - Communicates with backend APIs.
+
+Backend Developer: - Develops server-side logic. - Creates and manages
+APIs. - Handles authentication and authorization. - Connects the
+application with databases.
+
+Database Administrator (DBA): - Manages databases. - Creates and
+maintains database structures. - Handles backup and recovery. - Manages
+database security, users, and permissions. - Monitors database
+performance.
+
+7.  Installing and Configuring VS Code for HTML, CSS, and JavaScript
+
+Steps: 1. Download and install Visual Studio Code. 2. Open VS Code and
+create a project folder. 3. Create files named index.html, style.css,
+and script.js. 4. Link style.css with index.html using a tag. 5. Link
+script.js using a
+tag. 6. Install useful extensions such as Live Server and Prettier. 7.
+Open index.html with Live Server to test the web page. 8. Use the
+browser’s Developer Tools to inspect HTML, CSS, and JavaScript.
+
+Sample project structure:
+
+WebProject/ |– index.html |– style.css |– script.js
+
+Screenshot: Take a screenshot after VS Code is installed and configured,
+showing the project files and code editor.
+
+8.  Difference Between Static and Dynamic Websites
+
+Static Website: A static website displays fixed content. The same
+content is generally delivered to users unless the files are manually
+changed. Example: A simple portfolio or college information page made
+only with HTML and CSS.
+
+Dynamic Website: A dynamic website can generate or update content based
+on users, databases, login status, time, or other inputs. Example:
+Amazon, where product information, prices, carts, and recommendations
+can change dynamically.
+
+Main difference: Static websites mainly use fixed files, while dynamic
+websites usually involve server-side processing and/or databases to
+generate changing content.
+
+9.  Five Web Browsers and Their Rendering Engines
+
+10. Google Chrome - Uses the Blink rendering engine.
+
+11. Microsoft Edge - Uses Blink through the Chromium project.
+
+12. Mozilla Firefox - Uses the Gecko rendering engine.
+
+13. Apple Safari - Uses the WebKit rendering engine.
+
+14. Opera - Uses Blink through the Chromium project.
+
+Rendering engines differ in how they interpret HTML, CSS, and other web
+technologies and convert them into the visual page shown to the user.
+Different engines may support features differently, which can sometimes
+cause small differences in website appearance or behavior.
+
+10. Basic Web Architecture Flow: Client, Server, Database, and APIs
+
+Diagram:
+
+                 HTTP/HTTPS Request
+
+[Client / Browser] ————————> | | | v | [Web/Application Server] | | |
+API Calls | | | v | [Database] | | | Data / Query Result | | | v
+<—————————- [Server] HTTP/HTTPS Response
+
+Explanation: The client, usually a web browser, sends a request to the
+server. The server processes the request and may use APIs to communicate
+with other services or applications. It can also query a database to
+retrieve or store information. After processing the request, the server
+sends the required response back to the client.
