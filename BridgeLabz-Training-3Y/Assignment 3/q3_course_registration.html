@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Registration</title>
+</head>
+<body>
+    <header>
+        <h1>Student Course Registration</h1>
+    </header>
+
+    <main>
+        <form>
+            <fieldset>
+                <legend>Student Details</legend>
+                <p>
+                    <label for="student-name">Student Name:</label>
+                    <input type="text" id="student-name" name="student-name">
+                </p>
+                <p>
+                    <label for="student-email">Email:</label>
+                    <input type="email" id="student-email" name="student-email">
+                </p>
+                <p>
+                    <label for="course">Select a Course:</label>
+                    <select id="course" name="course">
+                        <option value="web-development">Web Development</option>
+                        <option value="data-structures">Data Structures</option>
+                        <option value="database-systems">Database Systems</option>
+                        <option value="computer-networks">Computer Networks</option>
+                    </select>
+                </p>
+                <p>
+                    <button type="submit">Register</button>
+                </p>
+            </fieldset>
+        </form>
+
+        <h2>Available Course Schedules</h2>
+        <table border="1">
+            <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Instructor</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>10:00 AM - 11:00 AM</td>
+                <td>Dr. Meera Iyer</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>2:00 PM - 3:00 PM</td>
+                <td>Prof. Rohan Shah</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>11:00 AM - 12:00 PM</td>
+                <td>Ms. Kavita Rao</td>
+            </tr>
+        </table>
+    </main>
+</body>
+</html>
